@@ -1,0 +1,15 @@
+domains:
+    - book-store
+php_version: "8.5"
+js_runtime: bun
+framework: laravel
+framework_version: "13"
+secured: true
+services:
+    - postgres
+    - mailpit
+    - meilisearch
+    - redis
+workers:
+    - queue
+    - schedule
